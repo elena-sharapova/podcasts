@@ -1,0 +1,21 @@
+{
+  "name": "vibecast-studio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "lint": "eslint src --ext .ts"
+  },
+  "dependencies": {
+    "redom": "^4.3.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.17.0",
+    "typescript-eslint": "^8.18.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.3"
+  }
+}
